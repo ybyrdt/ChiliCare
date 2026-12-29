@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="ChiliCare membantu menganalisis gejala tanaman cabai dengan metode Certainty Factor.">
+  <meta name="theme-color" content="#153d2a">
+  <title>ChiliCare — Sistem Pakar Tanaman Cabai</title>
+  <link rel="icon" href="assets/icons/leaf.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css?v=20261230c" rel="stylesheet">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand brand" href="#beranda" aria-label="ChiliCare, beranda">
+        <span class="brand-mark"><i class="bi bi-flower1"></i></span>
+        <span>Chili<span class="brand-light">Care</span><small>SMART PLANT COMPANION</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Buka navigasi"><span
+          class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <div class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <a class="nav-link" href="#beranda">Beranda</a>
+          <a class="nav-link" href="#tentang">Tentang Sistem</a>
+          <a class="nav-link" href="#penyakit">Info Penyakit</a>
+          <a class="nav-link" href="#riwayat">Riwayat</a>
+          <a class="nav-link" href="#pengembang">Pengembang</a>
+          <a class="btn btn-nav ms-lg-3" href="#diagnosis"><i class="bi bi-activity me-2"></i>Mulai Diagnosis</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-image"></div>
+      <div class="container hero-content">
+        <div class="row align-items-center g-4 g-lg-5 min-vh-hero">
+          <div class="col-lg-7">
+            <span class="eyebrow"><span class="pulse-dot"></span> PENDAMPING CERDAS TANAMAN CABAI</span>
+            <h1>Rawat cabai dengan<br><span>lebih yakin.</span></h1>
+            <p class="hero-copy">Kenali kemungkinan penyakit tanaman cabai dari gejalanya. ChiliCare membantu
+              menganalisis pilihan Anda dengan metode Certainty Factor.</p>
+            <div class="hero-actions d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-coral btn-lg" href="#diagnosis">Mulai Diagnosis <i
+                  class="bi bi-arrow-up-right ms-2"></i></a>
+              <a class="btn btn-outline-light btn-lg" href="#tentang">Kenali sistem <i
+                  class="bi bi-arrow-down ms-2"></i></a>
+            </div>
+            <div class="hero-proof"><span><i class="bi bi-check-circle-fill"></i> 6 penyakit</span><span><i
+                  class="bi bi-check-circle-fill"></i> 22 gejala</span><span><i class="bi bi-check-circle-fill"></i>
+                Perhitungan transparan</span></div>
+          </div>
+          <div class="col-lg-5 d-none d-lg-block">
+            <a class="hero-note" href="#diagnosis" aria-label="Mulai konsultasi diagnosis">
+              <div class="hero-note-top">
+                <span class="note-icon"><i class="bi bi-clipboard2-pulse"></i></span>
+                <span class="note-badge">Certainty Factor</span>
+              </div>
+              <div class="hero-note-body">
+                <strong>Mulai dari gejala</strong>
+                <p>Pilih tingkat keyakinan yang paling sesuai dengan kondisi tanaman Anda untuk melihat perhitungan CF
+                  secara transparan.</p>
+              </div>
+              <div class="hero-note-stats">
+                <div><b>6</b><span>Penyakit</span></div>
+                <div><b>22</b><span>Gejala</span></div>
+                <div><b>4</b><span>Skala CF</span></div>
+              </div>
+              <div class="hero-note-cta">
+                <span>Buka form diagnosis</span>
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="hero-scroll"><span></span> GULIR UNTUK MENJELAJAHI</div>
+      </div>
+    </section>
+
+    <section class="benefits section-pad">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="benefit-item"><span class="benefit-icon"><i class="bi bi-search-heart"></i></span>
+              <div>
+                <h3>Analisis gejala</h3>
+                <p>Telusuri gejala yang tampak dengan pilihan keyakinan bertingkat.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="benefit-item"><span class="benefit-icon coral-icon"><i class="bi bi-bar-chart-line"></i></span>
+              <div>
+                <h3>Hasil terukur</h3>
+                <p>Lihat persentase CF dan tahapan kombinasi setiap penyakit.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="benefit-item"><span class="benefit-icon gold-icon"><i class="bi bi-clock-history"></i></span>
+              <div>
+                <h3>Tersimpan pribadi</h3>
+                <p>Riwayat diagnosis disimpan di browser perangkat Anda.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad how-section">
+      <div class="container">
+        <div class="section-heading text-center"><span class="eyebrow eyebrow-green">MUDAH DIGUNAKAN</span>
+          <h2>Tiga langkah menuju <span>pemahaman.</span></h2>
+          <p>Mulai dari pengamatan sederhana, lalu biarkan sistem membantu menghitungnya.</p>
+        </div>
+        <div class="row g-4 mt-4">
+          <div class="col-md-4">
+            <article class="step-card"><span class="step-number">01</span><i class="bi bi-eye step-icon"></i>
+              <h3>Amati tanaman</h3>
+              <p>Periksa daun, batang, akar, bunga, dan buah cabai Anda.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="step-card"><span class="step-number">02</span><i class="bi bi-ui-checks step-icon"></i>
+              <h3>Pilih gejala</h3>
+              <p>Isi gejala yang terlihat dan tentukan tingkat keyakinan Anda.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="step-card"><span class="step-number">03</span><i
+                class="bi bi-clipboard2-pulse step-icon"></i>
+              <h3>Pahami hasil</h3>
+              <p>Tinjau kemungkinan, rincian hitung, dan informasi yang tersedia.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="tentang">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="about-visual"><img src="assets/images/chilli-cabe.jpg" alt="Tanaman cabai berbuah"
+                loading="lazy">
+              <div class="visual-caption"><i class="bi bi-lightbulb"></i><span>Berbasis pengetahuan<br><strong>Certainty
+                    Factor</strong></span></div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <span class="eyebrow eyebrow-green">TENTANG SISTEM</span>
+            <h2 class="section-title">Pengetahuan ahli,<br><span>dibantu teknologi.</span></h2>
+            <p class="body-copy">Sistem pakar adalah program yang menggunakan basis pengetahuan dan aturan untuk
+              membantu menganalisis suatu masalah. ChiliCare memakai daftar gejala dan aturan penyakit yang disediakan
+              dalam basis pengetahuan project ini.</p>
+            <p class="body-copy">Certainty Factor (CF) digunakan untuk menggabungkan tingkat keyakinan pakar terhadap
+              gejala dengan tingkat keyakinan pengguna. Basis pengetahuan merujuk pada jurnal <em>Expert System With
+                Certainty Factor For Early Diagnosis Of Red Chili Peppers Diseases</em> (Agus, Wulandari &amp; Astuti,
+              2017).</p>
+            <div class="formula-box"><span>RUMUS CF EVIDENCE</span><strong>CF(E) = CF(Pakar) ×
+                CF(User)</strong><small>CF Gabungan = CF₁ + CF₂ × (1 − CF₁)</small></div>
+          </div>
+        </div>
+        <div class="row g-3 mt-5">
+          <div class="col-md-4">
+            <div class="system-fact"><span>01</span>
+              <h3>Masukan</h3>
+              <p>Gejala teramati dan nilai keyakinan pengguna (0,0–0,8).</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="system-fact"><span>02</span>
+              <h3>Pengolahan</h3>
+              <p>CF Evidence dihitung untuk aturan tiap penyakit secara terpisah.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="system-fact"><span>03</span>
+              <h3>Keluaran</h3>
+              <p>Urutan kemungkinan penyakit dan tahapan hitung yang dapat ditinjau.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="disease-section section-pad" id="penyakit">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 section-heading">
+          <div><span class="eyebrow eyebrow-green">BASIS PENGETAHUAN</span>
+            <h2>Kenali penyakit <span>cabai.</span></h2>
+            <p>Enam penyakit utama tanaman cabai beserta gejala dan penyebabnya.</p>
+          </div>
+          <span class="data-note"><i class="bi bi-journal-text me-2"></i>Rujukan: Agus et al., 2017 (JAIS)</span>
+        </div>
+        <div class="row g-4 mt-3" id="diseaseCards"></div>
+      </div>
+    </section>
+
+    <section class="diagnosis-section section-pad" id="diagnosis">
+      <div class="container">
+        <div class="diagnosis-intro">
+          <span class="eyebrow eyebrow-light">RUANG DIAGNOSIS</span>
+          <h2>Apa yang Anda lihat<br>pada tanaman?</h2>
+          <p>Pilih tingkat keyakinan untuk setiap gejala. Gejala yang tidak dipilih atau bernilai 0 dianggap tidak
+            dialami.</p>
+          <div class="confidence-legend"><span><b>0,0</b> Tidak mengalami</span><span><b>0,4</b>
+              Rendah</span><span><b>0,6</b> Sedang</span><span><b>0,8</b> Tinggi</span></div>
+        </div>
+        <form id="diagnosisForm" novalidate>
+          <div class="symptom-toolbar">
+            <div class="symptom-toolbar-info">
+              <strong>Daftar gejala</strong>
+              <span class="symptom-toolbar-meta">Basis pengetahuan memiliki 22 gejala <span class="count-pill"
+                  id="selectedSymptomCount">0 gejala dipilih</span></span>
+            </div>
+            <button type="button" class="btn btn-reset" id="resetButton"><i
+                class="bi bi-arrow-counterclockwise me-2"></i>Reset pilihan</button>
+          </div>
+          <div class="symptom-controls">
+            <div class="symptom-search">
+              <i class="bi bi-search" aria-hidden="true"></i>
+              <input type="search" id="symptomSearch" placeholder="Cari gejala (mis. daun, menguning, buah, G14)..."
+                aria-label="Cari gejala">
+              <button type="button" class="search-clear d-none" id="clearSearchButton" aria-label="Hapus pencarian"><i
+                  class="bi bi-x-lg"></i></button>
+            </div>
+            <div class="symptom-filters" id="symptomFilters" role="group" aria-label="Filter kategori gejala">
+              <button type="button" class="filter-chip is-active" data-filter="all">Semua</button>
+              <button type="button" class="filter-chip" data-filter="daun">Daun</button>
+              <button type="button" class="filter-chip" data-filter="buah">Buah &amp; Bunga</button>
+              <button type="button" class="filter-chip" data-filter="batang">Batang &amp; Akar</button>
+              <button type="button" class="filter-chip" data-filter="tanaman">Tanaman</button>
+              <button type="button" class="filter-chip" data-filter="selected">Terpilih</button>
+            </div>
+          </div>
+          <div class="row g-3" id="symptomList"></div>
+          <div class="symptom-no-results d-none" id="symptomNoResults">
+            <i class="bi bi-search"></i>
+            <p>Tidak ada gejala yang cocok dengan pencarian atau filter ini.</p>
+            <button type="button" class="btn btn-reset" id="resetFilterButton">Tampilkan semua gejala</button>
+          </div>
+          <div class="form-actions"><a class="btn btn-back" href="#beranda"><i
+                class="bi bi-arrow-left me-2"></i>Kembali</a><button type="submit" class="btn btn-coral btn-lg">Proses
+              Diagnosis <i class="bi bi-arrow-right ms-2"></i></button></div>
+        </form>
+        <div id="diagnosisAlert" class="alert diagnosis-alert d-none" role="alert"></div>
+        <section id="resultSection" class="result-section d-none" aria-live="polite">
+          <div class="result-header">
+            <div><span class="eyebrow eyebrow-green">HASIL ANALISIS</span>
+              <h2 id="resultTitle">Hasil diagnosis</h2>
+            </div>
+            <div class="result-header-actions">
+              <button type="button" class="btn btn-print" id="printButton"><i class="bi bi-printer me-2"></i>Cetak /
+                PDF</button>
+              <button type="button" class="btn btn-outline-green" id="repeatButton"><i
+                  class="bi bi-arrow-repeat me-2"></i>Diagnosis ulang</button>
+            </div>
+          </div>
+          <div id="resultContent"></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="history-section section-pad" id="riwayat">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 section-heading">
+          <div><span class="eyebrow eyebrow-green">CATATAN ANDA</span>
+            <h2>Riwayat <span>diagnosis.</span></h2>
+            <p>Disimpan lokal di browser ini dan tidak dikirim ke server.</p>
+          </div><button class="btn btn-delete d-none" id="clearHistoryButton" type="button"><i
+              class="bi bi-trash3 me-2"></i>Hapus riwayat</button>
+        </div>
+        <div id="historyList" class="history-list mt-4"></div>
+      </div>
+    </section>
+
+    <section class="team-section section-pad" id="pengembang">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6"><span class="eyebrow eyebrow-light">TENTANG PENGEMBANG</span>
+            <h2>Belajar bersama,<br><span>bertumbuh bersama.</span></h2>
+            <p>ChiliCare adalah project akademik Sistem Pakar untuk mendemonstrasikan penerapan metode Certainty Factor
+              pada diagnosis tanaman cabai. Hasil sistem merupakan informasi awal, bukan diagnosis agronomis
+              profesional.</p>
+            <div class="team-contact"><i class="bi bi-mortarboard"></i><span>Project akademik Ilmu
+                Komputer<br><strong>Sistem Pakar · ChiliCare</strong></span></div>
+          </div>
+          <div class="col-lg-6">
+            <div class="team-card">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h3>Anggota kelompok</h3>
+              </div>
+              <div class="member-row"><span>01</span><strong>Moh Dwi Wahyudi</strong><small>Ketua Kelompok</small></div>
+              <div class="member-row"><span>02</span><strong>Raditya Naila Sahwa Fahrezzy</strong><small>Anggota</small>
+              </div>
+              <div class="member-row"><span>03</span><strong>Muhammad Ilham Asrofi</strong><small>Anggota</small></div>
+              <div class="member-row"><span>04</span><strong>Nurul Hidayati</strong><small>Anggota</small></div>
+              <div class="member-row"><span>05</span><strong>Devi Adeliya</strong><small>Anggota</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#beranda"><i class="bi bi-flower1 me-2"></i>ChiliCare</a>
+      <div class="footer-links">
+        <span>Rujukan basis pengetahuan: Agus, Wulandari &amp; Astuti (2017), JAIS Vol. 2 No. 2.</span>
+        <span>Foto hero: <a href="https://commons.wikimedia.org/wiki/File:Chilli_plant_2.jpg" target="_blank"
+            rel="noopener noreferrer">Challiyan · CC BY-SA 4.0</a></span>
+      </div>
+      <span class="footer-copy">© <span id="currentYear"></span> ChiliCare</span>
+    </div>
+  </footer>
+
+  <div class="mobile-diagnosis-bar" id="mobileDiagnosisBar" aria-hidden="true">
+    <div class="mobile-bar-meta">
+      <strong id="mobileSelectedCount">0 gejala</strong>
+      <span>dipilih</span>
+    </div>
+    <button type="button" class="btn btn-coral" id="mobileSubmitButton">Proses <i
+        class="bi bi-arrow-right ms-1"></i></button>
+  </div>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="js/data.js?v=20261230d"></script>
+  <script src="js/cf.js?v=20261224"></script>
+  <script src="js/app.js?v=20261230d"></script>
+</body>
+
+</html>
